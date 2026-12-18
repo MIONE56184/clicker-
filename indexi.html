@@ -1,0 +1,13 @@
+<button onclick="showMessage()">Показать сообщение</button>
+<p id="output"></p>
+
+<script>
+  let name = 'Игрок';
+  let score = 0;
+
+  function showMessage() {
+    score = score + 10;
+    document.getElementById('output').innerText =
+      name + ', твой счёт: ' + score;
+  }
+</script>
